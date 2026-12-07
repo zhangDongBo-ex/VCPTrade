@@ -1,0 +1,107 @@
+{
+  "sha256": "b0160f7a7a84f3cd309d467c026ace3dc70cf69d1aec2608046ea3bb1d92ae16",
+  "payload": {
+    "schema": 1,
+    "engine_version": "0.8.0",
+    "model": {
+      "name": "confirmed_declines_v1",
+      "lookback": 35,
+      "pivot_flank": 2,
+      "declines": 3,
+      "first_depth_max": 0.3,
+      "last_depth_min": 0.008,
+      "last_depth_max": 0.08,
+      "comparison": "Replace only the three fixed-window price-width tests with the last three confirmed close drawdowns.",
+      "unchanged": "Eligibility, 35-day active window, last5/first20 dry volume, 35-day high resistance, last5 low stop, breakout volume 1.5, pullbacks and anchor lifecycle.",
+      "timing": "Shape input ends before signal day. Both right-hand confirmation sessions must have ended. No cherry-picking earlier drawdowns."
+    },
+    "config": {
+      "initial_cash": 100000,
+      "risk_fraction": 0.003,
+      "max_position": 0.15,
+      "max_exposure": 0.6,
+      "max_positions": 5,
+      "min_amount": 100000000,
+      "min_listed_days": 250,
+      "contraction_ratio": 0.8,
+      "dry_volume_ratio": 0.7,
+      "breakout_volume_ratio": 1.5,
+      "max_chase": 0.03,
+      "min_stop_distance": 0.01,
+      "max_stop_distance": 0.1,
+      "commission": 0.0003,
+      "min_commission": 5,
+      "transfer_fee": 1e-05,
+      "slippage_bps": 10,
+      "max_holding_days": 60
+    },
+    "source_sha256": {
+      "__init__.py": "702b1f4750854fb8da44ab1feb4ae34b4152a0b267401ba2f0e42e9ddf4a7b63",
+      "__main__.py": "c631d20e98723953ff0599f80103253b6e6fbbf560244d57603f96ee9a1679d8",
+      "baostock_source.py": "252048667b4d453a202c896704b64a4450ddb21c8d1d9028a51a2dd55644f1cd",
+      "candidate.py": "db21b417af40aa7ea723e5bbfaf6eb9cdf9090efded7a0afa67708d10537c136",
+      "case_review.py": "6766b43a4a49ed73b54c06b1ed3556edafa58027cca97609c189f30ce6121499",
+      "data.py": "714869483d3598665072b6f2cecad0b8aacf58972f9820f6df5ae0b129f0f862",
+      "demo.py": "dd784c0de0dfb536f1ee0c960a112ce2f76a89fdb1bb0692492854e8f69d2869",
+      "diagnostics.py": "aad12661658b6cc3051af34eb3c1e64dd014719eb0cadca09d34da148d702a70",
+      "engine.py": "646cf7851ec2b9f202285dcca7cb28d4ddae2d6a4870dbbdf2587f43399d7f05",
+      "execution_data.py": "afc70616b517ee1146a5ecf93e504da4dd813f497dd95453cd15120fe6c55038",
+      "morphology.py": "408294a768f867a60dbd1174afc41107e03b5ecf481e3ea109835dbfe22cb2aa",
+      "report.py": "427abdaad9f0f49c432df0b3bd993f850ec18d4bac6b168fee1101cd1923628b",
+      "research.py": "ed5021a008aa4977ac8b0b2591c70548bb62de343c2dcff21cecbefcc97ec2cf",
+      "strategy.py": "ba843e718e06b60760096408212e7665941dcc3bb8df7aaef38ce952a69df901"
+    },
+    "sample": {
+      "schema": 1,
+      "name": "mainboard_convenience_20_v1",
+      "fixed_on": "2026-12-07",
+      "start": "2023-01-01",
+      "end": "2025-12-31",
+      "purpose": "在查看新增股票的信号前固定名单，用于诊断规则淘汰过程，不进行参数优化。",
+      "selection_method": "人工便利样本，保留原3只并加入17只熟悉的主板股票；不是随机抽样、历史指数成分股或样本外验证。",
+      "limitations": [
+        "偏向存续且知名的大公司，存在幸存者和选样偏差",
+        "不证明全市场交易机会分布或收益能力",
+        "数据异常不得通过删除股票掩盖"
+      ],
+      "symbols": [
+        "600000.SH",
+        "000001.SZ",
+        "600519.SH",
+        "600036.SH",
+        "600900.SH",
+        "601088.SH",
+        "600309.SH",
+        "600276.SH",
+        "000333.SZ",
+        "000651.SZ",
+        "002415.SZ",
+        "002594.SZ",
+        "601318.SH",
+        "600030.SH",
+        "601668.SH",
+        "600031.SH",
+        "601899.SH",
+        "002475.SZ",
+        "000858.SZ",
+        "600887.SH"
+      ]
+    },
+    "sample_sha256": "aac4942b22247e06a160b8c8feef9aa2ec03a66fefe69a37cb991af7264466b7",
+    "development": {
+      "start": "2023-01-01",
+      "end": "2025-12-31"
+    },
+    "validation": {
+      "start": "2026-01-01",
+      "end": "2026-12-04",
+      "history_start": "2025-01-01"
+    },
+    "limitations": [
+      "2026是本项目尚未查看的时间段，但股票名单是在2026年选定，仍有选样/幸存者偏差；不是前瞻实盘或无偏样本外检验。",
+      "仅比较信号数量和筛选过程，不计算收益，不按结果改阈值；新规则仍需独立验证。",
+      "原35日限制、收盘拐点、严格极值及2日确认延迟均为研究假设。"
+    ],
+    "policy": "锁文件使用独占创建；任何代码/规则改变均拒绝复用该锁。信号生成先用预热历史，再只统计指定评估区间。"
+  }
+}

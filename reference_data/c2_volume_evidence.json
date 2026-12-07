@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "scope": "核实价格复权与送转股数调整的区别；其余样本事件仍以供应商记录及价格勾稽检查为研究依据。",
+  "records": [
+    {
+      "symbol": "600036.SH",
+      "ex_date": "2024-07-11",
+      "record_date": "2024-07-10",
+      "published_on": "2024-07-04",
+      "cash_per_share": 1.972,
+      "share_multiplier": 1.0,
+      "source_title": "招商银行2023年年度A股分红派息实施公告，2024-029",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2024-07-04/1220527141.PDF"
+    },
+    {
+      "symbol": "002594.SZ",
+      "ex_date": "2025-07-29",
+      "record_date": "2025-07-28",
+      "published_on": "2025-07-22",
+      "cash_per_share": 3.974,
+      "share_multiplier": 3.0,
+      "new_share_listing_date": "2025-07-29",
+      "source_title": "比亚迪2024年度利润分配及资本公积金转增股本实施公告，2025-047",
+      "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2025-07-22/f30e6169-4779-487e-acff-8c1eff230fa4.PDF"
+    }
+  ]
+}

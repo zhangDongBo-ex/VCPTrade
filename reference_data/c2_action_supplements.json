@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "description": "C2独立补充：保留既有茅台记录，新增公告明确的差异化除息扣减；不覆盖真实派息金额或原缓存。",
+  "reference_cash_adjustments": [
+    {
+      "symbol": "600519.SH",
+      "ex_date": "2025-06-26",
+      "reference_cash": "27.600",
+      "announcement_date": "2025-06-20",
+      "source_url": "https://www.moutaichina.com/mtgf/articleFileDir/2025-06/27/4e629a49c49a4ecf8146968269989e46.pdf",
+      "source_title": "贵州茅台2024年年度权益分派实施公告，临2025-024：实际每股派息27.673元，除息参考价扣减27.600元"
+    },
+    {
+      "symbol": "600900.SH",
+      "ex_date": "2023-07-21",
+      "announcement_date": "2023-07-17",
+      "reference_cash": "0.8211",
+      "source_title": "长江电力2022年年度权益分派实施公告，2023-036",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2023-07-17/1217309077.PDF"
+    },
+    {
+      "symbol": "000333.SZ",
+      "ex_date": "2023-06-01",
+      "announcement_date": "2023-05-25",
+      "reference_cash": "2.45",
+      "source_title": "美的集团2022年度利润分配实施公告，2023-028",
+      "source_url": "https://epaper.cs.com.cn/zgzqb/html/2023-05/25/nw.D110000zgzqb_20230525_5-B067.htm"
+    },
+    {
+      "symbol": "000333.SZ",
+      "ex_date": "2024-05-15",
+      "announcement_date": "2024-05-09",
+      "reference_cash": "2.9791154",
+      "source_title": "美的集团2023年度利润分配实施公告，2024-030",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2024-05-09/1220011030.PDF"
+    },
+    {
+      "symbol": "000333.SZ",
+      "ex_date": "2025-06-12",
+      "announcement_date": "2025-06-05",
+      "reference_cash": "3.4788428",
+      "source_title": "美的集团2024年度A股利润分配实施公告，2025-040",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-06-05/1223788029.PDF"
+    },
+    {
+      "symbol": "000651.SZ",
+      "ex_date": "2024-08-28",
+      "announcement_date": "2024-08-22",
+      "reference_cash": "2.3337380",
+      "source_title": "格力电器2023年年度分红派息实施公告，2024-028",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-22/1220939473.PDF"
+    },
+    {
+      "symbol": "601318.SH",
+      "ex_date": "2023-06-14",
+      "announcement_date": "2023-06-07",
+      "reference_cash": "1.4761",
+      "source_title": "中国平安2022年年度分红派息实施公告（发行人公告转载）",
+      "source_url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=9273964&stockid=601318"
+    },
+    {
+      "symbol": "601318.SH",
+      "ex_date": "2025-06-30",
+      "announcement_date": "2025-06-20",
+      "reference_cash": "1.6046",
+      "source_title": "中国平安2024年年度权益分派实施公告，临2025-026",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-06-20/1223934698.PDF"
+    },
+    {
+      "symbol": "000333.SZ",
+      "ex_date": "2026-06-29",
+      "announcement_date": "2026-06-23",
+      "reference_cash": "3.7221885",
+      "source_title": "美的集团2025年度A股利润分配实施公告，2026-053",
+      "source_url": "https://ea-cdn.eurolandir.com/press-releases-attachments./4143849/01a4f25e-2e6b-4802-9d99-ca919cd38520.PDF"
+    },
+    {
+      "symbol": "000333.SZ",
+      "ex_date": "2026-11-30",
+      "announcement_date": "2026-11-23",
+      "reference_cash": "0.4847312",
+      "source_title": "美的集团2026年中期A股利润分配实施公告，2026-088",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1123/2026112301326_c.pdf"
+    }
+  ],
+  "records": [
+    {
+      "symbol": "600519.SH",
+      "source_url": "https://www.moutai.com.cn/mtgf/attachDir/2023/12/2023122716424647784.pdf",
+      "source_title": "贵州茅台2023年度回报股东特别分红实施公告，临2023-040，2023-12-14",
+      "record": {
+        "code": "sh.600519",
+        "dividPlanDate": "2023-12-14",
+        "dividRegistDate": "2023-12-19",
+        "dividOperateDate": "2023-12-20",
+        "dividPayDate": "2023-12-20",
+        "dividStocksPs": "0",
+        "dividReserveToStockPs": "0",
+        "dividCashPsBeforeTax": "19.106"
+      }
+    }
+  ]
+}

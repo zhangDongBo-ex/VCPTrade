@@ -1,0 +1,2 @@
+# Frozen research rules hash exact file bytes; preserve them across checkouts.
+* -text

@@ -1,0 +1,88 @@
+{
+  "sha256": "f8c92ba85e8c2d5363ab43ef9749d543dccfd1923dd96637ba05fb536b57e20a",
+  "payload": {
+    "schema": 1,
+    "experiment_name": "C2-20261207-v1",
+    "created_at": "2026-12-07T16:57:50+08:00",
+    "model": {
+      "name": "C2_share_basis_volume_v1",
+      "price_shape": "C1此前35日最后3次已确认收盘回撤",
+      "volume": "原始成交股数除以累计送转股数乘数；现金分红不改变股数乘数",
+      "timing": "形态排除观察日；逐日推进突破和回踩状态；不使用未来确认拐点",
+      "scope": "固定20只便利样本的信号观察，不模拟成交或计算收益"
+    },
+    "c1_lock_sha256": "b0160f7a7a84f3cd309d467c026ace3dc70cf69d1aec2608046ea3bb1d92ae16",
+    "config": {
+      "initial_cash": 100000,
+      "risk_fraction": 0.003,
+      "max_position": 0.15,
+      "max_exposure": 0.6,
+      "max_positions": 5,
+      "min_amount": 100000000,
+      "min_listed_days": 250,
+      "contraction_ratio": 0.8,
+      "dry_volume_ratio": 0.7,
+      "breakout_volume_ratio": 1.5,
+      "max_chase": 0.03,
+      "min_stop_distance": 0.01,
+      "max_stop_distance": 0.1,
+      "commission": 0.0003,
+      "min_commission": 5,
+      "transfer_fee": 1e-05,
+      "slippage_bps": 10,
+      "max_holding_days": 60
+    },
+    "symbols": [
+      "600000.SH",
+      "000001.SZ",
+      "600519.SH",
+      "600036.SH",
+      "600900.SH",
+      "601088.SH",
+      "600309.SH",
+      "600276.SH",
+      "000333.SZ",
+      "000651.SZ",
+      "002415.SZ",
+      "002594.SZ",
+      "601318.SH",
+      "600030.SH",
+      "601668.SH",
+      "600031.SH",
+      "601899.SH",
+      "002475.SZ",
+      "000858.SZ",
+      "600887.SH"
+    ],
+    "source_sha256": {
+      "c2_volume_basis.py": "b284ba88eb6a69c72c17ffeecaca9176a88ec71867f812793db1e8f7dbf06206",
+      "c2_daily_review.py": "0430bd191cac2ca628129e964e52f7e86b073a91b9c54d98339d5b8c7e6e7de4"
+    },
+    "supplements_sha256": "4f0344d57199730e40109b98af6d3d1b7c8780aac6a06667096d73e145245558",
+    "evidence_sha256": "f863cc2fe3206c08a3908eb2020efdfe42c3944f7c8bcff8e8e8317943dbc816",
+    "seen_datasets": [
+      {
+        "bundle_sha256": "168b114b75fad68b9f9eee91b02dff4eb626e830f03f3d30d46f6ae522937077",
+        "first_date": "2023-01-03",
+        "last_date": "2025-12-31",
+        "symbols": 20,
+        "sessions": 727
+      },
+      {
+        "bundle_sha256": "638dbfb76f5adf43e23ed4c88378476db158fa0ef406a92d8a7c71298f092aab",
+        "first_date": "2025-01-02",
+        "last_date": "2026-12-04",
+        "symbols": 20,
+        "sessions": 466
+      }
+    ],
+    "seen_through": "2026-12-04",
+    "post_lock_dates_from": "2026-12-08",
+    "policy": "冻结当天及更早日期只算历史复核；之后的输入交易日可标记为冻结后日期观察，不保证未见、无偏或盈利。",
+    "limitations": [
+      "本地代码与内容摘要用于发现意外漂移，不是第三方时间戳或防篡改认证。",
+      "20只便利样本有选样和幸存者偏差；供应商可能修订历史行情。",
+      "修改已锁定代码、参数、样本或补充资料须另建实验版本，不能覆盖原锁。"
+    ]
+  }
+}

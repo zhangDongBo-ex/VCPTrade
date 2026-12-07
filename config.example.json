@@ -1,0 +1,10 @@
+{
+  "initial_cash": 100000,
+  "risk_fraction": 0.003,
+  "max_position": 0.15,
+  "max_exposure": 0.60,
+  "max_positions": 5,
+  "min_amount": 100000000,
+  "min_listed_days": 250,
+  "slippage_bps": 10
+}

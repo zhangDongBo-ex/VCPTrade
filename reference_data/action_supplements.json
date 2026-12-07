@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "description": "补足已核实的供应商缺失事件；只追加，不覆盖现有记录。",
+  "reference_cash_adjustments": [
+    {
+      "symbol": "600519.SH",
+      "ex_date": "2025-06-26",
+      "reference_cash": "27.600",
+      "announcement_date": "2025-06-20",
+      "source_url": "https://www.moutaichina.com/mtgf/articleFileDir/2025-06/27/4e629a49c49a4ecf8146968269989e46.pdf",
+      "source_title": "贵州茅台2024年年度权益分派实施公告，临2025-024：实际每股派息27.673元，除息参考价扣减27.600元"
+    }
+  ],
+  "records": [
+    {
+      "symbol": "600519.SH",
+      "source_url": "https://www.moutai.com.cn/mtgf/attachDir/2023/12/2023122716424647784.pdf",
+      "source_title": "贵州茅台2023年度回报股东特别分红实施公告，临2023-040，2023-12-14",
+      "record": {
+        "code": "sh.600519",
+        "dividPlanDate": "2023-12-14",
+        "dividRegistDate": "2023-12-19",
+        "dividOperateDate": "2023-12-20",
+        "dividPayDate": "2023-12-20",
+        "dividStocksPs": "0",
+        "dividReserveToStockPs": "0",
+        "dividCashPsBeforeTax": "19.106"
+      }
+    }
+  ]
+}

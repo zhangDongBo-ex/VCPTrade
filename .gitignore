@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+tmp/
+output/
+.venv/
+.deps/
+data/
+.env
+.env.*
+!.env.example
